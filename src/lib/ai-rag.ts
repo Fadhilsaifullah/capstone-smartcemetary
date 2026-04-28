@@ -17,6 +17,16 @@ Prosedur:
 Biaya: Diatur oleh Perda setempat, bervariasi tergantung blok (A, B, C, D).
 Jam Operasional Kantor: Senin-Jumat 08.00-16.00 WIB.
 Layanan Pemakaman: 24 Jam dengan koordinasi petugas.
+
+Alur Pemakaman:
+1. Mendapatkan surat kematian dari rumah sakit/dokter
+2. Mengurus surat pengantar RT/RW lalu ke kelurahan
+3. Mendatangi TPU dan memilih petak makam
+4. Mengurus izin pemakaian tanah makam (IPTM)
+5. Pembayaran retribusi (jika ada)
+6. Proses pemakaman (penggalian, pemasangan peti, penutupan)
+7. Perawatan makam
+8. Perpanjangan sewa makam (jika berlaku)
 `;
 
 export async function askAI(message: string, userId?: string) {
@@ -28,7 +38,7 @@ export async function askAI(message: string, userId?: string) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: "qwen/qwen-2.5-coder-32b-instruct",
+        model: "qwen/qwen-2.5-32b-instruct",
         messages: [
           {
             role: "system",
