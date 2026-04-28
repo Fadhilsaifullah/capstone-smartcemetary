@@ -38,7 +38,7 @@ export async function askAI(message: string, userId?: string) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: "qwen/qwen-2.5-32b-instruct",
+        model: "qwen/qwen2.5-32b-instruct",
         messages: [
           {
             role: "system",
